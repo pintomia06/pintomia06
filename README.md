@@ -1,56 +1,38 @@
-Hi, I’m Mia Pinto 👋
+# I'm Mia Pinto 
 
-Computer Science student at the University of Buenos Aires (UBA), interested in software development, problem-solving, and technology.
+Computer Science student at the **University of Buenos Aires (UBA)**, interested in software development, problem-solving, and technology.
 
 Currently building personal projects while expanding my programming knowledge and exploring different areas of IT.
 
-🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-Programming: Python, Haskell
+**Programming:** Python, Haskell
 
-GUI Development: Tkinter, Pygame
+**GUI Development:** Tkinter, Pygame
 
-Web Development: HTML, CSS
+**Web Development:** HTML, CSS
 
-Tools: Git, GitHub, Visual Studio Code
+**Tools:** Git, GitHub, Visual Studio Code
 
-💻 Featured Projects
+## 💻 Featured Projects
 
-##Unit Converter
+| Project | Description | Technologies |
+|---|---|---|
+| [Unit Converter](https://github.com/pintomia06/unit-converter) | Modular unit conversion application with customizable themes and conversion history. | Python, Tkinter |
+| [Morse Code Decoder](https://github.com/pintomia06/morse-decoder) | Morse code encoder and decoder using a visual binary tree. | Python, Tkinter |
+| [Minesweeper](https://github.com/pintomia06/pygame-minesweeper) | Interactive Minesweeper game with multiple difficulty levels. | Python, Pygame |
+| [Tic Tac Toe](https://github.com/pintomia06/tic-tac-toe) | Two-player and computer-opponent game with basic AI logic. | Python, Pygame |
 
-A modular unit conversion application featuring 11 conversion categories, conversion history, and customizable themes.
+## 🌎 Languages
 
-Technologies: Python, Tkinter, JSON
+- Spanish — Native
+- English — Advanced (C1)
 
-##Morse Code Decoder
+## 📫 Contact
 
-A visual Morse code encoder and decoder featuring mouse and keyboard input and a binary Morse tree.
+- LinkedIn: [mia-pinto](https://www.linkedin.com/in/pintomia)
+- Email: 06mpinto@gmail.com
 
-Technologies: Python, Tkinter
+---
 
-##Minesweeper
-
-A Minesweeper game featuring four difficulty levels, randomly generated mines, a timer, and interactive animations.
-
-Technologies: Python, Pygame
-
-##Tic Tac Toe
-
-A Tic Tac Toe game with player-versus-player and player-versus-computer modes, including basic AI decision-making.
-
-Technologies: Python, Pygame
-
-
-🌎 Languages
-
-* Spanish — Native
-* English — Advanced (C1)
-
-📫 Contact
-
-* LinkedIn: mia-pinto
-* Email: 06mpinto@gmail.com
-
-⸻
-
-Always learning and building new things.
+*Always learning and building new things.*
