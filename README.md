@@ -16,9 +16,10 @@ Tools: Git, GitHub, Visual Studio Code
 
 💻 Featured Projects
 
-Project	Description	Technologies
-Unit Converter	Modular unit conversion application with customizable themes and conversion history.	Python, Tkinter
-Morse Code Decoder	Morse code encoder and decoder using a visual binary tree.	Python, Tkinter
+| Project	| | Description | | Technologies |
+- - - - - - - - - 
+| Unit Converter | |	Modular unit conversion application with customizable themes and conversion history. | | Python, Tkinter|
+|Morse Code Decoder|	|Morse code encoder and decoder using a visual binary tree.	||Python, Tkinter|
 Minesweeper	Interactive Minesweeper game with multiple difficulty levels.	Python, Pygame
 Tic Tac Toe	Two-player and computer-opponent game with basic AI logic.	Python, Pygame
 
